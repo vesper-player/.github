@@ -1,26 +1,29 @@
 <div align="center">
 
-<br />
+<img src="./vesper-banner.svg" alt="Vesper — Anime & Media Player for Android" width="100%" />
 
-<img src="./vesper-logo.svg" alt="Vesper" width="96" height="96" />
+<br /><br />
 
-<h1>VESPER</h1>
-
-<p><strong>A modern, extensible media player for Android.</strong></p>
-<p>Clean architecture. Zero clutter. Built for speed and control.</p>
+<p>
+  <a href="https://github.com/vesper-player/vesper/releases">
+    <img src="https://img.shields.io/badge/Android-Releases-0E1015?style=for-the-badge&logo=android&logoColor=white&labelColor=181B22" alt="Android Releases" />
+  </a>
+  <a href="https://github.com/vesper-player/vesper">
+    <img src="https://img.shields.io/badge/Kotlin-Compose-0E1015?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=181B22" alt="Kotlin & Jetpack Compose" />
+  </a>
+  <a href="https://github.com/vesper-player/vesper-sdk">
+    <img src="https://img.shields.io/badge/Extension-SDK-0E1015?style=for-the-badge&logo=typescript&logoColor=white&labelColor=181B22" alt="Vesper SDK" />
+  </a>
+  <a href="https://github.com/vesper-player/vesper/blob/main/LICENSE">
+    <img src="https://img.shields.io/badge/License-GPL--3.0-0E1015?style=for-the-badge&labelColor=181B22" alt="GPL-3.0 License" />
+  </a>
+</p>
 
 <br />
 
 <p>
-  <a href="https://github.com/vesper-player/vesper/releases">
-    <img src="https://img.shields.io/badge/RELEASES-ANDROID-0B0C10?style=flat-square&logo=android&logoColor=white" alt="Android Releases" />
-  </a>
-  <a href="https://github.com/vesper-player/vesper-sdk">
-    <img src="https://img.shields.io/badge/SDK-EXTENSIONS-0B0C10?style=flat-square&logo=typescript&logoColor=white" alt="Extension SDK" />
-  </a>
-  <a href="https://github.com/vesper-player/vesper/blob/main/LICENSE">
-    <img src="https://img.shields.io/badge/LICENSE-GPL--3.0-0B0C10?style=flat-square" alt="License" />
-  </a>
+  <strong>Built for people who care how their player feels.</strong><br />
+  <sub>Fast navigation, quiet design, and an open extension runtime — without the noise.</sub>
 </p>
 
 <br />
@@ -29,44 +32,60 @@
 
 ---
 
-### Core Architecture
-
-Vesper separates the **player** from the **sources** — keeping the application fast, lightweight, and fully extensible.
+### Repositories
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><code>vesper</code></strong><br />
-      <sub>Native Android Client · Kotlin &amp; Jetpack Compose</sub>
+      <a href="https://github.com/vesper-player/vesper"><strong>vesper</strong></a><br />
+      <sub><code>ANDROID CLIENT</code> &nbsp;·&nbsp; <code>KOTLIN</code> &nbsp;·&nbsp; <code>JETPACK COMPOSE</code></sub>
       <br /><br />
-      The core application housing the interface, media playback engine, local library, downloads, and isolated extension host.
+      The native Android app. Library management, offline downloads, playback engine, and an isolated host runtime built for smooth everyday use.
     </td>
     <td width="50%" valign="top">
-      <strong><code>vesper-sdk</code></strong><br />
-      <sub>Extension Development Kit · TypeScript</sub>
+      <a href="https://github.com/vesper-player/vesper-sdk"><strong>vesper-sdk</strong></a><br />
+      <sub><code>DEVELOPER KIT</code> &nbsp;·&nbsp; <code>TYPESCRIPT</code> &nbsp;·&nbsp; <code>MIT</code></sub>
       <br /><br />
-      Typed contracts, runtime utilities, and tooling required to build, test, and package custom extensions for Vesper.
+      Everything developers need to author, type-check, test, and package custom extensions against Vesper's public host contract.
     </td>
   </tr>
 </table>
 
+<br />
+
+### Design Principles
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>Native First</strong><br /><br />
+      <sub>Crafted with Jetpack Compose and modern Android APIs for fluid motion, crisp typography, and low overhead.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>Clean Separation</strong><br /><br />
+      <sub>The player stays separate from sources. You decide what runs inside your library — nothing is hardcoded or bundled.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>Open by Default</strong><br /><br />
+      <sub>Transparent client code, versioned SDK contracts, and predictable releases built in the open on GitHub.</sub>
+    </td>
+  </tr>
+</table>
+
+<br />
+
 ---
-
-### Philosophy
-
-- **Host, not hoster.** Vesper ships as a standalone media player and extension runtime with no bundled media sources.
-- **Native performance.** Designed for smooth scrolling, crisp motion, and reliable background playback across modern Android devices.
-- **Open &amp; modular.** Anyone can inspect the client, audit the runtime, or build compatible extensions using the public SDK.
-
----
-
-### Notice
-
-<sub>
-Vesper does not host, stream, or distribute any media content. The project provides only a media player and extension runtime. Users are solely responsible for any third-party extensions or sources they choose to install and use.
-</sub>
 
 <div align="center">
-  <br />
-  <sub><strong>VESPER</strong> · <code>github.com/vesper-player</code></sub>
+
+<sub>
+<strong>Disclaimer</strong><br />
+Vesper does not host, stream, or distribute any media content. It is strictly a standalone media player and extension runtime.<br />
+Users are solely responsible for the third-party extensions and sources they choose to add.
+</sub>
+
+<br /><br />
+
+<sub><strong>VESPER</strong> &nbsp;·&nbsp; <code>github.com/vesper-player</code></sub>
+
 </div>
